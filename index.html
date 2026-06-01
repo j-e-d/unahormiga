@@ -1,21 +1,23 @@
-<!DOCTYPE html>
+<!doctype html>
 <html>
   <head>
-    <meta charset="utf-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
     <title>Una Hormiga</title>
     <style type="text/css">
-      body { 
-        margin:40px auto;
-        max-width:650px;
-        line-height:1.6;
-        font-size:18px;
-        color:#444;
-        padding:0 10px;
-        background: #EEEEEE;
+      body {
+        margin: 40px auto;
+        max-width: 650px;
+        line-height: 1.6;
+        font-size: 18px;
+        color: #444;
+        padding: 0 10px;
+        background: #eeeeee;
       }
-      h1,h2,h3 {
-        line-height:1.2
+      h1,
+      h2,
+      h3 {
+        line-height: 1.2;
       }
       li {
         margin: 0 0 3.2px 0;
@@ -25,37 +27,300 @@
   <body>
     <header>
       <h1>Una Hormiga</h1>
+      <aside>
+        Bots, visualizaciones y herramientas hechas con datos abiertos.
+      </aside>
     </header>
     <h2>Trabajos</h2>
+    <ul>
+      <li>
+        <a href="https://quetren.com/">QuéTren</a>: información en tiempo real
+        sobre arribos de trenes y alertas del servicio ferroviario argentino.
+      </li>
+    </ul>
     <aside>Proyectos personales que ya no existen:</aside>
     <ul>
-      <li>enquevoy.com: mapa de transporte y búsqueda de recorridos en la Ciudad de Buenos Aires. (Google Maps API, Google Charts API, jQuery, Python, Google App Engine).</li>
-      <li>predixit.com: juego de predicciones deportivas. (PHP, Zend Framework).</li>
-      <li><a name="redactado"></a>Redactado: adaptación de <a href="http://newsdiffs.org">NewsDiffs.org</a> para medios de Argentina. (Django, Python, git, lxml, BeautifulSoup, Twitter Bootstrap)</li>
+      <li>
+        enquevoy.com: mapa de transporte y búsqueda de recorridos en la Ciudad
+        de Buenos Aires. (Google Maps API, Google Charts API, jQuery, Python,
+        Google App Engine).
+      </li>
+      <li>
+        predixit.com: juego de predicciones deportivas. (PHP, Zend Framework).
+      </li>
+      <li>
+        <a name="redactado"></a>Redactado: adaptación de
+        <a href="http://newsdiffs.org">NewsDiffs.org</a> para medios de
+        Argentina. (Django, Python, git, lxml, BeautifulSoup, Twitter Bootstrap)
+      </li>
     </ul>
     <h2>Visualizaciones</h2>
-    <ul>   
-      <li><a href="https://calendiario.unahormiga.com/">Calendiario</a>: visualización en forma de calendario de las tapas del micro-stio <a href="http://tapas.clarin.com/">tapas.clarin.com</a>. ImageMagick para achicar y unir las tapas. Python para scraping y scripts. Flask para el sitio de desarrollo, Bootstrap para que no se vea tan feo y Frozen Flask para convertirlo en páginas estáticas.</li>
-      <li><a href="https://mapaverde.unahormiga.com/">Mapaverde</a>: mapa de densidad de arbolado en la Ciudad de Buenos Aires usando el dataset provisto por el GCBA y varias herramientas GIS (Quantum Gis, PostGIS, TileMill y Leaflet entre otras).</li>
-      <li><a href="https://veredascaba.unahormiga.com/">Veredas CABA</a>: mapa de anchos de las veredas de la Ciudad de Buenos Aires.</li>
+    <ul>
+      <li>
+        <a href="https://calendiario.unahormiga.com/">Calendiario</a>:
+        visualización en forma de calendario de las tapas del micro-stio
+        <a href="http://tapas.clarin.com/">tapas.clarin.com</a>. ImageMagick
+        para achicar y unir las tapas. Python para scraping y scripts. Flask
+        para el sitio de desarrollo, Bootstrap para que no se vea tan feo y
+        Frozen Flask para convertirlo en páginas estáticas.
+      </li>
+      <li>
+        <a href="https://mapaverde.unahormiga.com/">Mapaverde</a>: mapa de
+        densidad de arbolado en la Ciudad de Buenos Aires usando el dataset
+        provisto por el GCBA y varias herramientas GIS (Quantum Gis, PostGIS,
+        TileMill y Leaflet entre otras).
+      </li>
+      <li>
+        <a href="https://veredascaba.unahormiga.com/">Veredas CABA</a>: mapa de
+        anchos de las veredas de la Ciudad de Buenos Aires.
+      </li>
     </ul>
     <h2>Bots</h2>
-    <aside>Detalle de algunos (en twitter la <a href="https://twitter.com/j_e_d/lists/bots">lista completa</a>):</aside>
+    <aside>
+      Casi todos dejaron de publicar cuando Twitter/X cerró su API gratuita;
+      siguen activos solo <a href="https://twitter.com/nyt_diff">nyt_diff</a> y
+      <a href="https://twitter.com/AfricaTotoAspen">ÁfricaDeTotoEnAspen</a> en
+      X, y
+      <a href="https://bsky.app/profile/cadaparcela.bsky.social">CadaParcela</a>
+      en Bluesky. Igual dejo los enlaces como registro. En Twitter está la
+      <a href="https://twitter.com/j_e_d/lists/bots">lista completa</a> (46).
+    </aside>
+    <h3>Datos abiertos</h3>
     <ul>
-      <li><a href="https://twitter.com/CadaParcela">CadaParcela</a>: usando la base del Relevamiento de Usos del Suelo de la Ciudad de Buenos Aires el bot publica imágenes de cada parcela disponibles por APIs de la ciudad y un mapa con la ubicación.</li>
-      <li><a href="https://twitter.com/columnistos">columnistOS</a>: contabilizá la cantidad de columnas de opinión, según el genero del autor, en la web de los principales diarios de Argentina y una vez por día genera un resumen en Twitter. El <a href="https://github.com/j-e-d/columnistos">código</a> lo usaron para hacer versiones en Chile, Colombia, Costa Rica y Paraguay. Idea de <a href="https://twitter.com/rusosnith">@rusosnith</a>.</li>
-      <li><a href="https://twitter.com/demoliendoBA">DemoliendoBA</a>: usando la base de permisos de obras de la Ciudad de Buenos Aires genera hilos de tres tweets por cada demoilicón, el primero con una imágen de la base de catastro de la ciudad anterior al permiso de obra, el segundo fotos posteriores a la fecha de demolición tomadas de Google Street View, y el tercero con la sección, manzana y parcela de la dirección.</li>
-      <li><a href="https://twitter.com/j_e_d/lists/editando">Editando *</a>: toman las noticias de la página principal de medios argentinos (y el New York Times), cuando detectan algún cambio en el título o la bajada generan una imágen que muestra que se eliminó y que se agregó. Son una adaptación de lo que hice para <a href="#redactado">Redactado</a> pero simplificado para Twitter. El <a href="https://github.com/j-e-d/nytdiff">código</a> de la versión para el NYT fue adaptado para otros medios.</li>
-      <li><a href="https://twitter.com/habitantesar">habitantesar</a>: usando los microdatos de la Encuesta Permanente de Hogares del INDEC genera pequeñas biografías de habitantes de la Argentina. Inspirado en <a href="https://twitter.com/censusAmericans">censusAmericans</a>.</li>
+      <li>
+        <a href="https://twitter.com/CadaParcela">CadaParcela</a> (Parcelas de
+        la CABA): usando la base del Relevamiento de Usos del Suelo de la Ciudad
+        de Buenos Aires el bot publica imágenes de cada parcela disponibles por
+        APIs de la ciudad y un mapa con la ubicación.
+        <strong
+          >Sigue activo en
+          <a href="https://bsky.app/profile/cadaparcela.bsky.social">Bluesky</a
+          >.</strong
+        >
+      </li>
+      <li>
+        <a href="https://twitter.com/CadaParcelaSV">CadaParcelaSV</a>: responde
+        a CadaParcela con una imagen reciente de la parcela tomada de Google
+        Street View.
+      </li>
+      <li>
+        <a href="https://twitter.com/demoliendoBA">DemoliendoBA</a>: usando la
+        base de permisos de obras de la Ciudad de Buenos Aires genera hilos de
+        tres tweets por cada demoilicón, el primero con una imágen de la base de
+        catastro de la ciudad anterior al permiso de obra, el segundo fotos
+        posteriores a la fecha de demolición tomadas de Google Street View, y el
+        tercero con la sección, manzana y parcela de la dirección.
+      </li>
+      <li>
+        <a href="https://twitter.com/columnistos">columnistOS</a>: contabilizá
+        la cantidad de columnas de opinión, según el genero del autor, en la web
+        de los principales diarios de Argentina y una vez por día genera un
+        resumen en Twitter. El
+        <a href="https://github.com/j-e-d/columnistos">código</a> lo usaron para
+        hacer versiones en Chile, Colombia, Costa Rica y Paraguay. Idea de
+        <a href="https://twitter.com/rusosnith">@rusosnith</a>.
+      </li>
+      <li>
+        <a href="https://twitter.com/habitantesar">habitantesar</a>: usando los
+        microdatos de la Encuesta Permanente de Hogares del INDEC genera
+        pequeñas biografías de habitantes de la Argentina. Inspirado en
+        <a href="https://twitter.com/censusAmericans">censusAmericans</a>.
+      </li>
+      <li>
+        <a href="https://twitter.com/cadaradiocensal"
+          >Radios Censales de Argentina</a
+        >: cada radio censal (2022) de la Argentina. Datos del INDEC, imágenes
+        de Mapbox.
+      </li>
+      <li>
+        <a href="https://twitter.com/DosKm2">Dos km²</a>: diagrama de la red
+        vial en 2 km² desde el centro de cada localidad. Datos de BAHRA, mapas
+        de OpenStreetMap.
+      </li>
+      <li>
+        <a href="https://twitter.com/cuantaVacunaAr">CuantasVacunasAr</a>: avisa
+        cada vez que se aplicó un 1% más de vacunas contra el COVID-19 en la
+        Argentina. Idea de
+        <a href="https://twitter.com/rusosnith">@rusosnith</a>.
+      </li>
+      <li>
+        <a href="https://twitter.com/nuevosrepos">Nuevos Repos</a>: avisa cada
+        vez que una entidad gubernamental .ar crea un repositorio en GitHub.
+        Inspirado en <a href="https://twitter.com/newgovrepos">@newgovrepos</a>.
+      </li>
+      <li>
+        <a href="https://twitter.com/SismosArg">Sismos Argentina</a>: sismos en
+        Argentina de magnitud 4 o más, registrados por el INPRES. No oficial.
+      </li>
+      <li>
+        <a href="https://twitter.com/domestic_trade">Domestic Trade</a>: muestra
+        parte de los datos del dataset sobre el comercio interno de esclavos en
+        EE.UU. (1856–1861) de Calomiris y Pritchett (DOI: 10.1257/aer.20131483).
+      </li>
+    </ul>
+    <h3>Titulares y ediciones</h3>
+    <ul>
+      <li>
+        <a href="https://twitter.com/j_e_d/lists/editando">Editando *</a>:
+        muestran qué se eliminó y qué se agregó cuando cambia el título o la
+        bajada de una noticia en la portada de un medio. Son una adaptación de
+        <a href="#redactado">Redactado</a> simplificada para Twitter; el
+        <a href="https://github.com/j-e-d/nytdiff">código</a> de la versión para
+        el New York Times (<a href="https://twitter.com/nyt_diff">@nyt_diff</a>,
+        «Editing The Gray Lady»,
+        <strong
+          >sigue activo, también en
+          <a href="https://bsky.app/profile/nytdiff.bsky.social"
+            >Bluesky</a
+          ></strong
+        >) se adaptó para los demás:
+        <a href="https://twitter.com/cl_diff">Clarín</a>,
+        <a href="https://twitter.com/ln_diff">La Nación</a>,
+        <a href="https://twitter.com/ib_diff">Infobae</a>,
+        <a href="https://twitter.com/p12_diff">Página 12</a>,
+        <a href="https://twitter.com/cc_diff">El Cronista</a>,
+        <a href="https://twitter.com/af_diff">Ámbito</a> y
+        <a href="https://twitter.com/tn_diff">TN</a>.
+      </li>
+      <li>
+        title <a href="https://twitter.com/ib_title">IB</a> /
+        <a href="https://twitter.com/in_title">in</a> /
+        <a href="https://twitter.com/tn_title_bot">TN</a> /
+        <a href="https://twitter.com/ln_title">ln</a>: avisan cada vez que
+        Infobae, INFOnews, TN o La Nación cambian el &lt;title&gt; de su home.
+      </li>
+      <li>
+        <a href="https://twitter.com/ln_dijo">LN dijo</a>: tuitea las palabras
+        que La Nación publica por primera vez en su sitio. Inspirado en
+        <a href="https://twitter.com/NYT_first_said">@NYT_first_said</a>.
+        <a href="https://twitter.com/dijo_meta">dijo_meta</a> le responde con
+        información adicional.
+      </li>
+      <li>
+        <a href="https://twitter.com/DosTitulos">Dos Títulos</a>: combina dos
+        títulos al azar de Google News Argentina en un solo tweet. Inspirado en
+        <a href="https://twitter.com/TwoHeadlines">@TwoHeadlines</a>.
+      </li>
+    </ul>
+    <h3>Canto y poesía</h3>
+    <ul>
+      <li>
+        <a href="https://twitter.com/gardelbot">Gardel Bot</a>: una canción por
+        día de Carlos Gardel.
+      </li>
+      <li>
+        <a href="https://twitter.com/bot_marley">Bot Marley</a>: canta una
+        canción por día de Bob Marley.
+      </li>
+      <li>
+        <a href="https://twitter.com/ro_bot_dylan">Ro Bot Dylan</a>: una canción
+        por día de Bob Dylan.
+      </li>
+      <li>
+        <a href="https://twitter.com/p_funk_bot">GC Bot</a>: canta una canción
+        de Parliament-Funkadelic por día.
+      </li>
+      <li>
+        <a href="https://twitter.com/electrovador">electrovador</a>: genera
+        versos en forma de décimas citando tweets ajenos.
+      </li>
+      <li>
+        <a href="https://twitter.com/JJNNRVVBJJNN">Le cadavre exquis</a>: poesía
+        generada con la API de <a href="https://www.wordnik.com/">Wordnik</a>.
+      </li>
+      <li>
+        <a href="https://twitter.com/Cecinestpas_exe">Ceci n'est pas</a>:
+        combina palabras tomadas de
+        <a href="https://www.dicollecte.org/">dicollecte.org</a> con imágenes de
+        Google.
+      </li>
+      <li>
+        <a href="https://twitter.com/CallecitasBsAs">Callecitas de Bs As</a>:
+        imágenes de Google Street View con textos de tangos.
+        <a href="https://twitter.com/CallecitasBsAs2">Callecitas 2</a> es la
+        versión sin filtros.
+      </li>
+    </ul>
+    <h3>Juegos e imágenes</h3>
+    <ul>
+      <li>
+        <a href="https://twitter.com/mnba_bot">MNBA Bot</a>: publica imágenes al
+        azar de la colección del Museo Nacional de Bellas Artes. No asociado al
+        museo.
+      </li>
+      <li>
+        <a href="https://twitter.com/FeedingAI">FeedingAI</a>: «adiviná el
+        dibujo» con imágenes de The Quick Draw Dataset (Google AI Experiments);
+        muestra qué adivinó la computadora.
+      </li>
+      <li>
+        <a href="https://twitter.com/botfoundahaiku">botfoundahaiku</a>: escribe
+        haikus con los datos de objetos perdidos de las últimas 24 hs en el
+        subte de Nueva York (MTA).
+      </li>
+      <li>
+        <a href="https://twitter.com/CiberOvejas">CiberOvejas</a>: sueños
+        remixados.
+      </li>
+      <li>
+        <a href="https://twitter.com/TelescreenBsAs">Telescreen Bs As</a>:
+        imágenes de las cámaras de
+        <a href="https://twitter.com/batransito">@batransito</a>.
+      </li>
+    </ul>
+    <h3>Otros</h3>
+    <ul>
+      <li>
+        <a href="https://twitter.com/CucuBot">CucuBot</a>: da la hora usando
+        fotos públicas del Cucú de Villa Carlos Paz.
+      </li>
+      <li>
+        <a href="https://twitter.com/AfricaTotoAspen">ÁfricaDeTotoEnAspen</a>:
+        avisa cuando suena «Africa» de Toto en la radio Aspen.
+        <strong>Sigue activo en X.</strong>
+      </li>
+      <li>
+        <a href="https://twitter.com/ooccrb">out of context (cita requerida)</a>
+        y <a href="https://twitter.com/ooccnb">(citation needed)</a>: tuitean
+        fragmentos de Wikipedia en español e inglés marcados por carecer de
+        referencias.
+      </li>
+      <li>
+        <a href="https://twitter.com/barradePROgreso">Barra de PROgreso</a>:
+        barra de progreso del mandato de gobierno. Inspirado en
+        <a href="https://twitter.com/year_progress">@year_progress</a>.
+      </li>
+      <li><a href="https://twitter.com/EvitaViviera">Si Evita viviera…</a></li>
     </ul>
     <h2>Contacto</h2>
     <ul>
       <li>email: <a href="mailto:jed@unahormiga.com">jed@unahormiga.com</a></li>
       <li>github: <a href="https://github.com/j-e-d/">j-e-d</a></li>
       <li>twitter: <a href="https://twitter.com/j_e_d">@j_e_d</a></li>
+      <li>
+        bluesky:
+        <a href="https://bsky.app/profile/j-e-d.bsky.social"
+          >@j-e-d.bsky.social</a
+        >
+      </li>
+      <li>
+        mastodon:
+        <a href="https://mastodon.social/@j_e_d">@j_e_d@mastodon.social</a>
+      </li>
     </ul>
-    <hr>
-    <script>(function(i,s,o,g,r,a,m){i['GoogleAnalyticsObject']=r;i[r]=i[r]||function(){(i[r].q=i[r].q||[]).push(arguments)},i[r].l=1*new Date();a=s.createElement(o),m=s.getElementsByTagName(o)[0];a.async=1;a.src=g;m.parentNode.insertBefore(a,m)})(window,document,'script','//www.google-analytics.com/analytics.js','ga');ga('create','UA-7756151-1','auto');ga('send','pageview');
-    </script> 
+    <hr />
+    <!-- Google tag (gtag.js) -->
+    <script
+      async
+      src="https://www.googletagmanager.com/gtag/js?id=G-5XNG8S93EZ"
+    ></script>
+    <script>
+      window.dataLayer = window.dataLayer || [];
+      function gtag() {
+        dataLayer.push(arguments);
+      }
+      gtag("js", new Date());
+      gtag("config", "G-5XNG8S93EZ");
+    </script>
   </body>
 </html>
